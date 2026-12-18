@@ -1,0 +1,14 @@
+import streamlit as st
+
+st.title("Marvellous Infosystems")
+
+st.header("Hello from Marvellous Infosystems")
+
+st.subheader("Python Data Science batch")
+
+st.write("Welcome to Python")
+iValue = 3.13
+st.write("Version : ",iValue)
+
+sValue = "Guido Van Rassuo"
+st.write("Creator : ",sValue)
